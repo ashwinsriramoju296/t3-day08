@@ -1,17 +1,27 @@
 {
   "dataset": "NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set (FD001)",
-  "n_train_rows": 20631,
-  "n_train_engines": 100,
-  "n_test_engines": 100,
+  "n_train_rows": 50,
+  "n_train_engines": 1,
+  "n_test_engines": 3,
   "rul_cap": 125,
   "model": "RandomForestRegressor(n_estimators=100)",
-  "test_rmse": 18.1116,
-  "test_mae": 13.2036,
+  "test_rmse": 74.2776,
+  "test_mae": 70.9667,
   "sample_predictions": [
-    {"engine": 1, "predicted_rul": 119.9, "true_rul": 112},
-    {"engine": 85, "predicted_rul": 107.98, "true_rul": 118},
-    {"engine": 39, "predicted_rul": 120.28, "true_rul": 142},
-    {"engine": 22, "predicted_rul": 114.47, "true_rul": 111},
-    {"engine": 14, "predicted_rul": 102.65, "true_rul": 107}
+    {
+      "engine": 1,
+      "predicted_rul": 16.55,
+      "true_rul": 112
+    },
+    {
+      "engine": 2,
+      "predicted_rul": 22.79,
+      "true_rul": 98
+    },
+    {
+      "engine": 3,
+      "predicted_rul": 26.76,
+      "true_rul": 69
+    }
   ]
 }

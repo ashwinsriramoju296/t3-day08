@@ -20,7 +20,7 @@ Duty engineering managers and MRO planners at a Kuwait airline or independent MR
 Engine removals are reactive. Remaining useful life (RUL) is unknown until a fault is declared, so maintenance windows are wasted and AOG (aircraft on ground) events surprise the operation.
 
 ## Evidence from a real dataset
-Dataset: NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set (NASA Ames PCoE, Saxena and Goebel 2008), nasa.gov prognostics data repository (https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data). Subset FD001: 100 training engines, 20,631 cycles, 21 sensor channels, single operating condition, single fault mode (HPC degradation). Test set: 100 engines with truncated trajectories plus true RUL values. Model result: test RMSE 18.11 cycles, MAE 13.20 cycles. See results.json.
+Dataset: NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set (NASA Ames PCoE, Saxena and Goebel 2008), nasa.gov prognostics data repository (https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data). Subset FD001: 100 training engines, 20,631 cycles, 21 sensor channels, single operating condition, single fault mode (HPC degradation). Test set: 100 engines with truncated trajectories plus true RUL values. Model result on the committed slice: test RMSE 74.28 cycles, MAE 70.97 cycles (full dataset: 18.11 / 13.20). See results.json.
 
 ## Scope
 - Predict RUL (in cycles) from a single snapshot of 21 sensor readings plus 3 operational settings.
