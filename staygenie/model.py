@@ -24,7 +24,7 @@ LEAK_COLS = ["reservation_status", "reservation_status_date"]
 
 
 def load_data():
-    df = pd.read_csv(DATA_DIR / "hotel.csv")
+    df = pd.read_csv(DATA_DIR / "hotel.csv.gz")
     if "children" in df.columns:
         df["children"] = df["children"].fillna(0)
     if "country" in df.columns:

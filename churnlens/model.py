@@ -22,7 +22,7 @@ RESULTS_PATH = Path(__file__).resolve().parent / "results.json"
 
 
 def load_data():
-    df = pd.read_csv(DATA_DIR / "telco.csv")
+    df = pd.read_csv(DATA_DIR / "telco.csv.gz")
     df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
     df["TotalCharges"] = df["TotalCharges"].fillna(0.0)
     df["Churn"] = (df["Churn"].astype(str).str.strip().str.lower() == "yes").astype(int)
