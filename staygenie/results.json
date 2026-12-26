@@ -1,0 +1,14 @@
+{
+  "dataset": "Hotel Booking Demand (Kaggle Jesse Mostipak; Antonio, Almeida, Nunes, Data in Brief Vol 22, Feb 2019)",
+  "n_rows": 119390,
+  "n_features": 29,
+  "train_rows": 89542,
+  "test_rows": 29848,
+  "cancellation_rate": 0.3704,
+  "model": "RandomForestClassifier(n_estimators=150, balanced)",
+  "test_accuracy": 0.8946,
+  "test_precision": 0.8668,
+  "test_recall": 0.8452,
+  "test_f1": 0.8559,
+  "test_roc_auc": 0.9588
+}
