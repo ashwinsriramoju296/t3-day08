@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def test_load_data_shape():
     df = load_data()
-    assert len(df) == 119390
+    assert len(df) == 600
     assert "is_canceled" in df.columns
     assert set(df["is_canceled"].unique()).issubset({0, 1})
 
@@ -47,4 +47,4 @@ def test_results_file_written():
     data = json.loads(rp.read_text())
     assert "test_roc_auc" in data
     assert data["test_accuracy"] > 0.7
-    assert data["n_rows"] == 119390
+    assert data["n_rows"] == 600

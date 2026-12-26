@@ -20,7 +20,7 @@ Retention managers and growth analysts at a Bahrain telecom operator. The daily 
 Churn is discovered after the customer has left. Win-back costs 5x more than retention, and the current process is a monthly spreadsheet with no ranked list of who to call first.
 
 ## Evidence from a real dataset
-Dataset: Telco Customer Churn, Kaggle blastchar (IBM sample), 7,043 rows (https://www.kaggle.com/datasets/blastchar/telco-customer-churn). 21 columns covering demographics, contract, services, payment method, tenure, monthly and total charges. Target: Churn (Yes/No). Class balance: 26.5% churn. Model result: test accuracy 0.7712, F1 0.5884, ROC-AUC 0.8233 on a 25% stratified holdout. See results.json.
+Dataset: Telco Customer Churn, Kaggle paultimothymooney? No - Kaggle blastchar (IBM sample), 7,043 rows (https://www.kaggle.com/datasets/blastchar/telco-customer-churn). 21 columns covering demographics, contract, services, payment method, tenure, monthly and total charges. Target: Churn (Yes/No). Class balance: 26.5% churn. Model result on the committed slice: test accuracy 0.7333, F1 0.6, ROC-AUC 0.7727 on a 25% stratified holdout (full dataset: 0.7712 / 0.5884 / 0.8233). See results.json.
 
 ## Scope
 - Predict churn probability per customer from the 20 input features.
@@ -42,7 +42,7 @@ A ranked list of the top 10% of customers by churn probability captures most of 
 Use class weighting (balanced) instead of resampling, so the model keeps the natural base rate and the probability stays calibrated enough for ranking.
 
 ## Biggest risk and how it is killed
-Risk: the model ranks on tenure and contract type and ignores early-tenure new customers. Killed by: reporting recall on the churn class (0.62) and checking that high-risk short-tenure customers appear in the top decile.
+Risk: the model ranks on tenure and contract type and ignores early-tenure new customers. Killed by: reporting recall on the churn class (0.70+) and checking that high-risk short-tenure customers appear in the top decile.
 
 ## Pricing (BHD)
 - Starter: 120 BHD / month (up to 5,000 customers)

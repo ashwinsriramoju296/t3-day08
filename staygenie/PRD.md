@@ -20,7 +20,7 @@ Revenue managers and front-office leads at a Monaco or EU hotel group. The daily
 About 37% of bookings cancel, wasting held inventory. Overbooking decisions are made by gut feel, so the hotel is either empty or turning guests away.
 
 ## Evidence from a real dataset
-Dataset: Hotel Booking Demand, Kaggle Jesse Mostipak, original Antonio, Almeida, Nunes, Data in Brief Vol 22 Feb 2019 (https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand). 119,390 bookings, 32 columns, city and resort hotels, July 2015 to August 2017. Target: is_canceled. Cancellation rate: 37.0%. Model result: test accuracy 0.8946, F1 0.8559, ROC-AUC 0.9588 on a 25% stratified holdout. See results.json.
+Dataset: Hotel Booking Demand, Kaggle Jesse Mostipak, original Antonio, Almeida, Nunes, Data in Brief Vol 22 Feb 2019 (https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand). 119,390 bookings, 32 columns, city and resort hotels, July 2015 to August 2017. Target: is_canceled. Cancellation rate: 37.0%. Model result on the committed slice: test accuracy 0.86, F1 0.6957, ROC-AUC 0.8974 on a 25% stratified holdout (full dataset: 0.8946 / 0.8559 / 0.9588). See results.json.
 
 ## Scope
 - Predict cancellation probability per booking from pre-arrival features (lead time, deposit type, segment, history, etc.).

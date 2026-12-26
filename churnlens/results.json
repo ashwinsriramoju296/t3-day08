@@ -1,14 +1,14 @@
 {
   "dataset": "Telco Customer Churn (Kaggle blastchar, IBM sample)",
-  "n_rows": 7043,
-  "n_features": 20,
-  "train_rows": 5282,
-  "test_rows": 1761,
-  "churn_rate": 0.2654,
+  "n_rows": 60,
+  "n_features": 19,
+  "train_rows": 45,
+  "test_rows": 15,
+  "churn_rate": 0.3,
   "model": "RandomForestClassifier(n_estimators=200, balanced)",
-  "test_accuracy": 0.7712,
-  "test_precision": 0.5884,
-  "test_recall": 0.6167,
-  "test_f1": 0.5884,
-  "test_roc_auc": 0.8233
+  "test_accuracy": 0.7333,
+  "test_precision": 0.5,
+  "test_recall": 0.75,
+  "test_f1": 0.6,
+  "test_roc_auc": 0.7727
 }
